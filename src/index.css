@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDPMincho:wght@400;700&family=BIZ+PMincho:wght@400;700&family=DotGothic16&family=Hachi+Maru+Pop&family=Hina+Mincho&family=Kaisei+Decol:wght@400;500;700&family=Kaisei+Opti:wght@400;500;700&family=Kaisei+Tokumin:wght@400;500;700&family=Klee+One:wght@400;600&family=M+PLUS+Rounded+1c:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Reggae+One&family=Sawarabi+Mincho&family=Shippori+Mincho:wght@400;500;700&family=Shippori+Mincho+B1:wght@400;500;700&family=Stick&family=Train+One&family=Yuji+Boku&family=Yuji+Mai&family=Yuji+Syuku&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&family=Zen+Old+Mincho:wght@400;500;700&family=Zen+Murena&family=Zen+Antique&family=Zen+Antique+Soft&display=swap');
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css" layer(base);
+@import "./novert.css";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  /* システム明朝体 */
+  --font-system-mincho: serif;
+  --font-yu-mincho: "Yu Mincho", "YuMincho", serif;
+  --font-hiragino-mincho: "Hiragino Mincho ProN", "Hiragino Mincho Pro", serif;
+  --font-ms-mincho: "MS PMincho", "MS Mincho", serif;
+
+  --font-noto-serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-shippori: "Shippori Mincho", serif;
+  --font-shippori-b1: "Shippori Mincho B1", serif;
+  --font-biz-mincho: "BIZ UDPMincho", serif;
+  --font-biz-pmincho: "BIZ PMincho", serif;
+  --font-klee: "Klee One", serif;
+  --font-yuji: "Yuji Syuku", serif;
+  --font-hina: "Hina Mincho", serif;
+  --font-kaisei-decol: "Kaisei Decol", serif;
+  --font-kaisei-opti: "Kaisei Opti", serif;
+  --font-kaisei-tokumin: "Kaisei Tokumin", serif;
+  --font-sawarabi: "Sawarabi Mincho", serif;
+  --font-yuji-boku: "Yuji Boku", serif;
+  --font-yuji-mai: "Yuji Mai", serif;
+  --font-zen-old: "Zen Old Mincho", serif;
+  --font-zen-murena: "Zen Murena", serif;
+  --font-zen-antique: "Zen Antique", serif;
+  --font-zen-antique-soft: "Zen Antique Soft", serif;
+  
+  --font-noto-sans: "Noto Sans JP", sans-serif;
+  --font-zen-kaku: "Zen Kaku Gothic New", sans-serif;
+  --font-biz-gothic: "BIZ UDPGothic", sans-serif;
+  
+  --font-zen-maru: "Zen Maru Gothic", sans-serif;
+  --font-mplus-rounded: "M PLUS Rounded 1c", sans-serif;
+  --font-yusei: "Yusei Magic", sans-serif;
+  --font-hachi-maru: "Hachi Maru Pop", sans-serif;
+  
+  --font-dot: "DotGothic16", sans-serif;
+  --font-train: "Train One", display;
+  --font-reggae: "Reggae One", display;
+  --font-stick: "Stick", sans-serif;
+}
+
+.tategaki {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+
+[contenteditable]:empty::before {
+  content: attr(data-placeholder);
+  color: var(--color-caption);
+  pointer-events: none;
+  display: block;
+}
+/* 脚注のスタイル */
+.tategaki sup {
+  font-size: 1em;
+  vertical-align: middle;
+  margin: 0.3em 0;
+  text-orientation: upright;
+  display: inline-block;
+  position: static;
+  top: auto;
+}
+
+.tategaki sup a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4em;
+  height: 1.4em;
+  background-color: var(--color-type);
+  color: var(--color-sheet);
+  border-radius: 50%;
+  text-decoration: none;
+  font-weight: bold;
+  line-height: 1;
+  font-size: 0.8em;
+  box-shadow: var(--shadow-card);
+}
+
+.dark .tategaki sup a {
+  background-color: var(--color-type);
+  color: var(--color-sheet);
+}
+
+.tategaki .footnotes {
+  margin-top: 3em;
+  padding-top: 1em;
+  border-right: 1px solid var(--color-line);
+  font-size: 0.85em;
+}
+
+.dark .tategaki .footnotes {
+  border-right-color: var(--color-line);
+}
+
+.tategaki .footnotes ol {
+  padding-right: 1.5em;
+  list-style-type: decimal;
+}
+
+.tategaki .footnotes li {
+  margin-bottom: 0.5em;
+}
+
+.tategaki .data-footnote-backref {
+  text-decoration: none;
+  margin-top: 0.5em;
+  display: inline-block;
+}

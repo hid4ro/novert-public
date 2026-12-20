@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#738994"/><stop offset="1" stop-color="#e1dcce"/></linearGradient>
+    <pattern id="rain" width="67" height="79" patternUnits="userSpaceOnUse"><path d="m13 10-5 23m42 11-2 11" fill="none" stroke="#eff4ed" stroke-opacity=".55" stroke-linecap="round"/></pattern>
+  </defs>
+  <rect width="480" height="360" fill="url(#sky)"/>
+  <path d="M0 212q110-80 235-21t245-5v174H0" fill="#91a69f"/>
+  <rect width="480" height="360" fill="url(#rain)"/>
+  <path d="M0 37h480M122 0v309" stroke="#697876" stroke-width="8"/>
+  <path d="M0 309h480v51H0" fill="#bdab92"/>
+  <ellipse cx="308" cy="319" rx="56" ry="4" fill="#9a9485"/>
+  <path d="m285 164 13 153" stroke="#776958" stroke-width="6"/>
+  <g transform="translate(285 164)">
+    <path d="M0 0-56-69-6-53Z" fill="#496d82"/><path d="M0 0 69-56 53-6Z" fill="#d4b786"/>
+    <path d="M0 0 56 69 6 53Z" fill="#7698ac"/><path d="M0 0-69 56-53 6Z" fill="#eee3c9"/>
+    <circle r="5" fill="#745c49"/>
+  </g>
+</svg>

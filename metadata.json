@@ -1,0 +1,5 @@
+{
+  "name": "Novert",
+  "description": "AIが自動で縦書きの小説形式に整形してくれるアプリ。Vertical Novel Formatter.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,19 @@
+{
+  "git": {
+    "deploymentEnabled": { "next": false }
+  },
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/format.ts": {
+      "maxDuration": 60
+    },
+    "api/extract.ts": {
+      "maxDuration": 15
+    }
+  },
+  "regions": [
+    "hnd1"
+  ]
+}
